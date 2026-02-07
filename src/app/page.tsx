@@ -121,6 +121,7 @@ export default function Home() {
                             src={attachment.preview_url}
                             className={styles.image}
                             alt={attachment.description || ''}
+                            draggable={false}
                           />
                         </button>
                       </Drawer.Trigger>
@@ -134,6 +135,7 @@ export default function Home() {
                               src={attachment.url}
                               className={styles.drawerImage}
                               alt={attachment.description || ''}
+                              draggable={false}
                             />
                             <div className={styles.drawerStatusDetails}>
                               <div
