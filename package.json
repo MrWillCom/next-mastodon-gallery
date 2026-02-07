@@ -11,24 +11,24 @@
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
-    "@types/node": "22.13.1",
-    "@types/react": "19.1.10",
-    "@types/react-dom": "19.1.7",
+    "@types/node": "25.2.1",
+    "@types/react": "19.2.13",
+    "@types/react-dom": "19.2.3",
     "blurhash": "^2.0.5",
-    "eslint": "9.33.0",
-    "eslint-config-next": "15.4.6",
+    "eslint": "10.0.0",
+    "eslint-config-next": "16.1.6",
     "modern-normalize": "^3.0.1",
-    "next": "15.4.10",
-    "react": "19.1.1",
+    "next": "16.1.6",
+    "react": "19.2.4",
     "react-blurhash": "^0.3.0",
-    "react-dom": "19.1.1",
-    "swr": "^2.3.6",
-    "typescript": "5.9.2",
+    "react-dom": "19.2.4",
+    "swr": "^2.4.0",
+    "typescript": "5.9.3",
     "vaul": "^1.1.2"
   },
   "devDependencies": {
-    "prettier": "3.6.2",
-    "sass": "^1.90.0"
+    "prettier": "3.8.1",
+    "sass": "^1.97.3"
   },
-  "packageManager": "pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748"
+  "packageManager": "pnpm@10.28.2+sha512.41872f037ad22f7348e3b1debbaf7e867cfd448f2726d9cf74c08f19507c31d2c8e7a11525b983febc2df640b5438dee6023ebb1f84ed43cc2d654d2bc326264"
 }
